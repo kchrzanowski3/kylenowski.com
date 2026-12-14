@@ -21,7 +21,7 @@
   },
   "dependencies": {
     "@astrojs/react": "^7.1.9",
-    "astro": "^7.4.13",
+    "astro": "^7.4.14",
     "firebase": "12.19.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
@@ -30,13 +30,13 @@
     "@astrojs/check": "^0.9.12",
     "@firebase/rules-unit-testing": "5.0.2",
     "@google-cloud/functions-framework": "5.0.5",
-    "@playwright/test": "1.65.1",
-    "@types/react": "^19.3.0",
+    "@playwright/test": "1.65.2",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "esbuild": "0.28.2",
     "firebase-admin": "14.5.1",
-    "firebase-tools": "15.37.0",
+    "firebase-tools": "15.38.1",
     "typescript": "^6.0.3",
-    "vitest": "5.1.1"
+    "vitest": "5.1.2"
   }
 }
